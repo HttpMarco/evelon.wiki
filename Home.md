@@ -1,4 +1,5 @@
-Welcome to the **Evelon wiki** where the **magic** happens 🧙‍♂️🧝‍♂️
+🇬🇧 | Welcome to the **Evelon wiki** where the **magic** happens. 🧙‍♂️🧝‍♂️
+🇩🇪 | Willkommen zu **Evelon wiki** hier wo die **Magie** passiert. 🧙‍♂️🧝‍♂️
 
 # Dependency
 Maven:

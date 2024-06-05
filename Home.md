@@ -31,9 +31,9 @@ Gradle:
 ```gradle
 compile "dev.httpmarco.evelon:evelon-common:VERSION"
 
-<!-- If you want to use MariaDB -->
+# If you want to use MariaDB
 compile "dev.httpmarco.evelon:evelon-sql-mariadb:VERSION"
-<!-- If you want to use H2 -->
+# If you want to use H2
 compile "dev.httpmarco.evelon:evelon-sql-h2:VERSION"
 ```
 

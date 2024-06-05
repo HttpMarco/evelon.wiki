@@ -12,9 +12,16 @@ Maven:
     <artifactId>evelon-common</artifactId>
     <version>VERSION</version>
 </dependency>
+<!-- If you want to use MariaDB -->
 <dependency>
     <groupId>dev.httpmarco.evelon</groupId>
     <artifactId>evelon-sql-mariadb</artifactId>
+    <version>VERSION</version>
+</dependency>
+<!-- If you want to use H2 -->
+<dependency>
+    <groupId>dev.httpmarco.evelon</groupId>
+    <artifactId>evelon-sql-h2</artifactId>
     <version>VERSION</version>
 </dependency>
 ```
@@ -22,5 +29,8 @@ Maven:
 Gradle:
 ```gradle
 compile "dev.httpmarco.evelon:evelon-common:VERSION"
+<!-- If you want to use MariaDB -->
 compile "dev.httpmarco.evelon:evelon-sql-mariadb:VERSION"
+<!-- If you want to use H2 -->
+compile "dev.httpmarco.evelon:evelon-sql-h2:VERSION"
 ```

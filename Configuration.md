@@ -25,6 +25,8 @@ ConnectionAuthenticationPath.set(path.toString());
 
 Ensure that the directory is created before executing the above code. 🥇
 
+>------------------------------------------------------------------------------------------------------->
+
 # Germany | 🇩🇪
 Wenn der Konfigurationspfad nicht geändert wird, wird die Datei `evelon-connection-credentials.json` im Home-Verzeichnis erstellt.
 

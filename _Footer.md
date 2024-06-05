@@ -1,1 +1,1 @@
-Made with ❤️ from **FlxwDNS**
+Made with ❤️ from **FlxwDNS** | Please like and follow: https://github.com/FlxwDNS

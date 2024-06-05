@@ -1,1 +1,1 @@
-Made with ❤️ from **FlxwDNS** | Please follow: https://github.com/FlxwDNS
+Made with ❤️ from **FlxwDNS** | Please follow: https://github.com/FlxwDNS | Unbezahlte Werbung

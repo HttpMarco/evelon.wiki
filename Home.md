@@ -1,6 +1,7 @@
 Welcome to the **Evelon wiki** where the **magic** happens 🧙‍♂️🧝‍♂️
 
 # Dependency
+Maven:
 ```xml
 <repository>
     <id>bytemc</id>
@@ -9,15 +10,16 @@ Welcome to the **Evelon wiki** where the **magic** happens 🧙‍♂️🧝‍�
 <dependency>
     <groupId>dev.httpmarco.evelon</groupId>
     <artifactId>evelon-common</artifactId>
-    <version>1.0.21-20240513.124233-1</version>
+    <version>VERSION</version>
 </dependency>
 <dependency>
     <groupId>dev.httpmarco.evelon</groupId>
     <artifactId>evelon-sql-mariadb</artifactId>
-    <version>1.0.21-20240513.124233-1</version>
+    <version>VERSION</version>
 </dependency>
 ```
 
+Gradle:
 ```gradle
 compile "dev.httpmarco.evelon:evelon-common:VERSION"
 compile "dev.httpmarco.evelon:evelon-sql-mariadb:VERSION"

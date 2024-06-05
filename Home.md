@@ -1,1 +1,1 @@
-Welcome to the evelon wiki!
+Welcome to the **Evelon wiki** where the **magic** begins 🧙‍♂️🧝‍♂️

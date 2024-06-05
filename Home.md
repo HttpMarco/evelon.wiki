@@ -36,3 +36,5 @@ compile "dev.httpmarco.evelon:evelon-sql-mariadb:VERSION"
 <!-- If you want to use H2 -->
 compile "dev.httpmarco.evelon:evelon-sql-h2:VERSION"
 ```
+
+Link: https://s01.oss.sonatype.org/content/repositories/snapshots/dev/httpmarco/evelon/

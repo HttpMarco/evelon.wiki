@@ -40,6 +40,8 @@ compile "dev.httpmarco.evelon:evelon-common:VERSION"
 compile "dev.httpmarco.evelon:evelon-sql-mariadb:VERSION"
 //If you want to use H2
 compile "dev.httpmarco.evelon:evelon-sql-h2:VERSION"
+//If you want to use Mysql
+compile "dev.httpmarco.evelon:evelon-sql-mysql:VERSION"
 ```
 
 Link: https://s01.oss.sonatype.org/content/repositories/snapshots/dev/httpmarco/evelon/

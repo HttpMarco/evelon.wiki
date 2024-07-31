@@ -5,6 +5,7 @@ Maven:
     <id>bytemc</id>
     <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url>
 </repository>
+
 <dependency>
     <groupId>dev.httpmarco.evelon</groupId>
     <artifactId>evelon-common</artifactId>
@@ -21,6 +22,12 @@ Maven:
 <dependency>
     <groupId>dev.httpmarco.evelon</groupId>
     <artifactId>evelon-sql-h2</artifactId>
+    <version>VERSION</version>
+</dependency>
+<!-- If you want to use Mysql-->
+<dependency>
+    <groupId>dev.httpmarco.evelon</groupId>
+    <artifactId>evelon-sql-mysql</artifactId>
     <version>VERSION</version>
 </dependency>
 ```

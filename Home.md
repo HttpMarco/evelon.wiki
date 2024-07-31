@@ -5,7 +5,8 @@ Maven:
     <id>bytemc</id>
     <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url>
 </repository>
-
+```
+```xml
 <dependency>
     <groupId>dev.httpmarco.evelon</groupId>
     <artifactId>evelon-common</artifactId>
